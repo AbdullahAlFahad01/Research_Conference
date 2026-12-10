@@ -21,7 +21,7 @@ I am sincerely grateful to the conference organizers, respected teachers, mentor
 
 ### 📸 Conference Highlights
 
-\<p align="center">   \<img src="Images/image1.jpg" width="32%" />   \<img src="YOUR-IMAGE-2.jpg" width="32%" />   \<img src="YOUR-IMAGE-3.jpg" width="32%" /> \</p>
+\<p align="center">   \<img src="RICRF26/Images/Image.jpg" width="32%" />   \<img src="YOUR-IMAGE-2.jpg" width="32%" />   \<img src="YOUR-IMAGE-3.jpg" width="32%" /> \</p>
 
 \<p align="center">   \<img src="YOUR-IMAGE-4.jpg" width="32%" />   \<img src="YOUR-IMAGE-5.jpg" width="32%" />   \<img src="YOUR-IMAGE-6.jpg" width="32%" /> \</p>
 
