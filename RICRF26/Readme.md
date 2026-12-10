@@ -22,9 +22,9 @@ I am sincerely grateful to the conference organizers, respected teachers, mentor
 ### 📸 Conference Highlights
 
 <p align="center">
-  <img src="Images/Image.jpg" width="32%" />
-  <img src="Images/Image%202.jpg" width="32%" />
-  <img src="Images/Image%203.jpg" width="32%" />
+  <img src="Image.jpg" width="32%" />
+  <img src="Image%202.jpg" width="32%" />
+  <img src="Image%203.jpg" width="32%" />
 </p>
 
 
