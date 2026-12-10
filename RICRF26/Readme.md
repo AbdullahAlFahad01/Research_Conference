@@ -21,7 +21,7 @@ I am sincerely grateful to the conference organizers, respected teachers, mentor
 
 ### 📸 Conference Highlights
 
-![Conference Image](Images/Image.jpg)
+![Conference Image](RICRF26/Images/Image.jpeg)
 ![Presentation](Images/Image%202.jpg)
 ![Award](Images/Image%203.jpg)
 
